@@ -22,7 +22,7 @@ import java.util.*;
 
 public class XGBoostOverloadClassifierBW {
 
-    private static final String MODEL_PATH = "/home/shieldx/Documents/project_backup/project/CloudSimSDN/src/main/java/org/cloudbus/cloudsim/algorithms/xgboost_mips_overload_model(2).json";
+    private static final String MODEL_PATH = System.getProperty("user.dir") + File.separator + "src" + File.separator + "main" + File.separator + "java" + File.separator + "org" + File.separator + "cloudbus" + File.separator + "cloudsim" + File.separator + "algorithms" + File.separator + "xgboost_mips_overload_model(2).json";
 
     private static final double BW_THRESHOLD = 0.6;
     private static final int SAMPLING_RATE = 5;

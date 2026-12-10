@@ -106,7 +106,7 @@ public class LSTMInference {
     private static String outputTensorName = null;
  
     public static void loaddata() throws IOException {
-        String baseDir = "/home/shieldx/Documents/project_backup/project/CloudSimSDN/server/export_for_java/";        
+        String baseDir = System.getProperty("user.dir") + File.separator + "server" + File.separator + "export_for_java" + File.separator;        
         if (!Files.exists(Paths.get(baseDir))) {
             System.err.println("Thư mục model không tồn tại: " + baseDir);
             return;
