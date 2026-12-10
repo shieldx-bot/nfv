@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "name": "client-01",
+      "type": "vm",
+      "group": "external-users",
+      "size": 1000,
+      "pes": 1,
+      "mips": 5000000,
+      "bw": 3000000,
+      "ram": 512
+    },
+    {
+      "name": "web-server-01",
+      "type": "vm",
+      "group": "app-tier",
+      "size": 1000,
+      "pes": 1,
+      "mips": 10000000,
+      "bw": 4000000,
+      "ram": 2048
+    },
+    {
+      "name": "fw-01",
+      "type": "middlebox",
+      "vnf_type": "FIREWALL",
+      "group": "security",
+      "size": 1000,
+      "pes": 1,
+      "mips": 4000000,
+      "mipoper": 168000,
+      "bw": 3000000,
+      "ram": 512
+    }
+  ],
+  "links": [
+    {
+      "name": "http",
+      "source": "client-01",
+      "destination": "web-server-01",
+      "bandwidth": 3000000
+    }
+  ],
+  "policies": [
+    {
+      "name": "policy_sfc_len1",
+      "source": "client-01",
+      "destination": "web-server-01",
+      "flowname": "http",
+      "bandwidth": 3000000,
+      "sfc": [
+        "fw-01"
+      ]
+    }
+  ]
+}

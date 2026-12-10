@@ -1,0 +1,66 @@
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ /home/shieldx/Documents/project/CloudSimSDN/.venv/bin/python /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/host_utilization/host_utilization.py
+
+============================================================
+UTILIZATION
+============================================================
+=== Trung bình Utilization toàn hệ thống ===
+Passive: 0.0007 %
+Reactive: 0.0007 %
+Reactive + Placement (TOPSIS-ENTROPY): 0.0006 %
+Reactive + Placement (AMS): 0.0006 %
+Reactive + Placement (DBN-TABU-SEARCH): 0.0006 %
+Reactive + Placement (ISSA): 0.0006 %
+Reactive + Placement (OLAIA): 0.0006 %
+
+Kruskal-Wallis: H=6.240, p=0.3969 -> không có ý nghĩa (alpha=0.05)
+Post-hoc Mann-Whitney U (Bonferroni alpha=0.0024):
+  Passive vs Reactive: U=510.0, p=0.3789 -> không có ý nghĩa
+  Passive vs Reactive + Placement (TOPSIS-ENTROPY): U=565.0, p=0.09033 -> không có ý nghĩa
+  Passive vs Reactive + Placement (AMS): U=540.0, p=0.1857 -> không có ý nghĩa
+  Passive vs Reactive + Placement (DBN-TABU-SEARCH): U=580.0, p=0.05543 -> không có ý nghĩa
+  Passive vs Reactive + Placement (ISSA): U=560.0, p=0.1053 -> không có ý nghĩa
+  Passive vs Reactive + Placement (OLAIA): U=576.0, p=0.0634 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (TOPSIS-ENTROPY): U=517.0, p=0.3251 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (AMS): U=486.0, p=0.5996 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (DBN-TABU-SEARCH): U=519.0, p=0.3108 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (ISSA): U=513.0, p=0.3551 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (OLAIA): U=530.0, p=0.2395 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (AMS): U=401.0, p=0.4731 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (DBN-TABU-SEARCH): U=432.0, p=0.7956 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (ISSA): U=434.0, p=0.8185 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (OLAIA): U=451.0, p=0.9941 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (DBN-TABU-SEARCH): U=478.0, p=0.6842 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (ISSA): U=486.0, p=0.5995 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (OLAIA): U=502.0, p=0.4462 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (ISSA): U=458.0, p=0.9116 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (OLAIA): U=476.0, p=0.7058 -> không có ý nghĩa
+  Reactive + Placement (ISSA) vs Reactive + Placement (OLAIA): U=468.0, p=0.7956 -> không có ý nghĩa
+
+============================================================
+MỨC ĐỘ CÂN BẰNG TẢI (Load Balancing)
+============================================================
+Passive: std(utilization) = 0.0011  (càng thấp = tải càng cân bằng)
+Reactive: std(utilization) = 0.0012  (càng thấp = tải càng cân bằng)
+Reactive + Placement (TOPSIS-ENTROPY): std(utilization) = 0.0012  (càng thấp = tải càng cân bằng)
+Reactive + Placement (AMS): std(utilization) = 0.0012  (càng thấp = tải càng cân bằng)
+Reactive + Placement (DBN-TABU-SEARCH): std(utilization) = 0.0012  (càng thấp = tải càng cân bằng)
+Reactive + Placement (ISSA): std(utilization) = 0.0012  (càng thấp = tải càng cân bằng)
+Reactive + Placement (OLAIA): std(utilization) = 0.0012  (càng thấp = tải càng cân bằng)
+=> Chiến thuật cân bằng tải tốt nhất: Passive
+
+============================================================
+BẢNG TÓM TẮT
+============================================================
+                                        Mean Utilization (%)  Std Utilization (Load Balance)
+Passive                                               0.0007                          0.0011
+Reactive                                              0.0007                          0.0012
+Reactive + Placement (TOPSIS-ENTROPY)                 0.0006                          0.0012
+Reactive + Placement (AMS)                            0.0006                          0.0012
+Reactive + Placement (DBN-TABU-SEARCH)                0.0006                          0.0012
+Reactive + Placement (ISSA)                           0.0006                          0.0012
+Reactive + Placement (OLAIA)                          0.0006                          0.0012
+
+Đã lưu toàn bộ hình vào: /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/host_utilization/
+  - fig1-4: Utilization (timeseries, bar, boxplot, heatmap)
+  - summary_table.csv
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ 

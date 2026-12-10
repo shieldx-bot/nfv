@@ -1,0 +1,424 @@
+{
+  "nodes": [
+    {
+      "name": "sw-WA",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-CA1",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-CA2",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-IL",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-UT",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-TX",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 5,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-CO",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-MI",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-NE",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-GA",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-PA",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 6,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-DC",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 3,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-NY",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-NJ",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "host-WA",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-CA1",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-CA2",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-IL",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-UT",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-TX",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-CO",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-MI",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-NE",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-GA",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-PA",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-DC",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-NY",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-NJ",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    }
+  ],
+  "links": [
+    {
+      "source": "sw-WA",
+      "destination": "sw-CA1",
+      "latency": 21.0
+    },
+    {
+      "source": "sw-WA",
+      "destination": "sw-CA2",
+      "latency": 30.0
+    },
+    {
+      "source": "sw-WA",
+      "destination": "sw-IL",
+      "latency": 48.0
+    },
+    {
+      "source": "sw-CA1",
+      "destination": "sw-CA2",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-CA1",
+      "destination": "sw-UT",
+      "latency": 15.0
+    },
+    {
+      "source": "sw-CA2",
+      "destination": "sw-TX",
+      "latency": 36.0
+    },
+    {
+      "source": "sw-UT",
+      "destination": "sw-CO",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-UT",
+      "destination": "sw-MI",
+      "latency": 39.0
+    },
+    {
+      "source": "sw-CO",
+      "destination": "sw-NE",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-CO",
+      "destination": "sw-TX",
+      "latency": 24.0
+    },
+    {
+      "source": "sw-NE",
+      "destination": "sw-IL",
+      "latency": 15.0
+    },
+    {
+      "source": "sw-NE",
+      "destination": "sw-GA",
+      "latency": 27.0
+    },
+    {
+      "source": "sw-IL",
+      "destination": "sw-PA",
+      "latency": 15.0
+    },
+    {
+      "source": "sw-TX",
+      "destination": "sw-GA",
+      "latency": 21.0
+    },
+    {
+      "source": "sw-TX",
+      "destination": "sw-DC",
+      "latency": 36.0
+    },
+    {
+      "source": "sw-GA",
+      "destination": "sw-PA",
+      "latency": 15.0
+    },
+    {
+      "source": "sw-PA",
+      "destination": "sw-NY",
+      "latency": 6.0
+    },
+    {
+      "source": "sw-MI",
+      "destination": "sw-PA",
+      "latency": 15.0
+    },
+    {
+      "source": "sw-MI",
+      "destination": "sw-NY",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-PA",
+      "destination": "sw-NJ",
+      "latency": 6.0
+    },
+    {
+      "source": "sw-NY",
+      "destination": "sw-NJ",
+      "latency": 6.0
+    },
+    {
+      "source": "sw-DC",
+      "destination": "sw-NJ",
+      "latency": 3.0
+    },
+    {
+      "source": "sw-WA",
+      "destination": "host-WA",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-CA1",
+      "destination": "host-CA1",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-CA2",
+      "destination": "host-CA2",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-IL",
+      "destination": "host-IL",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-UT",
+      "destination": "host-UT",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-TX",
+      "destination": "host-TX",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-CO",
+      "destination": "host-CO",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-MI",
+      "destination": "host-MI",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-NE",
+      "destination": "host-NE",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-GA",
+      "destination": "host-GA",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-PA",
+      "destination": "host-PA",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-DC",
+      "destination": "host-DC",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-NY",
+      "destination": "host-NY",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-NJ",
+      "destination": "host-NJ",
+      "latency": 0.01
+    }
+  ]
+}

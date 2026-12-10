@@ -1,0 +1,4 @@
+Metric,Strategy A,Strategy B,U,p-value,Bonferroni alpha,Significant,Rank-biserial r,Effect size
+Downlink Utilization,Passive,Reactive,15.0,0.6991341991341992,0.016666666666666666,False,-0.16666666666666663,small
+Downlink Utilization,Passive,Reactive + Placement,17.0,0.9372294372294373,0.016666666666666666,False,-0.05555555555555558,negligible
+Downlink Utilization,Reactive,Reactive + Placement,21.0,0.6991341991341992,0.016666666666666666,False,0.16666666666666674,small

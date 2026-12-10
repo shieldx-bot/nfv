@@ -1,0 +1,58 @@
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ /home/shieldx/Documents/project/CloudSimSDN/.venv/bin/python /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/sw_energy/sw_energy.py
+
+============================================================
+SWITCH ENERGY
+============================================================
+=== Tổng Switch Energy toàn hệ thống ===
+Passive: 30.5794 kWh
+Reactive: 28.8314 kWh
+Reactive + Placement (TOPSIS-ENTROPY): 37.5336 kWh
+Reactive + Placement (AMS): 34.5095 kWh
+Reactive + Placement (DBN-TABU-SEARCH): 30.9994 kWh
+Reactive + Placement (ISSA): 37.6286 kWh
+Reactive + Placement (OLAIA): 37.6378 kWh
+=> Chiến thuật tiết kiệm năng lượng nhất: Reactive
+
+Kruskal-Wallis: H=2.726, p=0.8423 -> không có ý nghĩa (alpha=0.05)
+Post-hoc Mann-Whitney U (Bonferroni alpha=0.0024):
+  Passive vs Reactive: U=23.0, p=0.4848 -> không có ý nghĩa
+  Passive vs Reactive + Placement (TOPSIS-ENTROPY): U=14.0, p=0.5887 -> không có ý nghĩa
+  Passive vs Reactive + Placement (AMS): U=14.0, p=0.5887 -> không có ý nghĩa
+  Passive vs Reactive + Placement (DBN-TABU-SEARCH): U=23.0, p=0.4848 -> không có ý nghĩa
+  Passive vs Reactive + Placement (ISSA): U=14.0, p=0.5887 -> không có ý nghĩa
+  Passive vs Reactive + Placement (OLAIA): U=14.0, p=0.5887 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (TOPSIS-ENTROPY): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (AMS): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (DBN-TABU-SEARCH): U=14.0, p=0.5887 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (ISSA): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (OLAIA): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (AMS): U=23.0, p=0.4848 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (DBN-TABU-SEARCH): U=23.0, p=0.4848 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (ISSA): U=16.0, p=0.8182 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (OLAIA): U=17.0, p=0.9372 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (DBN-TABU-SEARCH): U=24.0, p=0.3939 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (ISSA): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (OLAIA): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (ISSA): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (OLAIA): U=13.0, p=0.4848 -> không có ý nghĩa
+  Reactive + Placement (ISSA) vs Reactive + Placement (OLAIA): U=19.0, p=0.9372 -> không có ý nghĩa
+
+============================================================
+BẢNG TÓM TẮT
+============================================================
+                                        Total Switch Energy (kWh)  Mean per Switch (kWh)  Std per Switch  Reduction vs Worst (%)
+Passive                                                   30.5794                 5.0966          3.9499                 18.7534
+Reactive                                                  28.8314                 4.8052          3.9113                 23.3977
+Reactive + Placement (TOPSIS-ENTROPY)                     37.5336                 6.2556          5.0322                  0.2768
+Reactive + Placement (AMS)                                34.5095                 5.7516          4.6376                  8.3117
+Reactive + Placement (DBN-TABU-SEARCH)                    30.9994                 5.1666          4.1919                 17.6376
+Reactive + Placement (ISSA)                               37.6286                 6.2714          5.0437                  0.0245
+Reactive + Placement (OLAIA)                              37.6378                 6.2730          5.0455                  0.0000
+
+Đã lưu toàn bộ hình vào: /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/sw_energy/
+  - fig1: Switch energy theo thời gian (timeseries)
+  - fig2: Switch energy trung bình mỗi switch (bar, mean±std)
+  - fig3: Phân phối switch energy (boxplot)
+  - fig4: Heatmap switch energy (switch x chiến thuật, có ghi số liệu)
+  - summary_table_sw_energy.csv
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ 

@@ -1,0 +1,8 @@
+,Total Switch Energy (kWh),Mean per Switch (kWh),Std per Switch,Reduction vs Worst (%)
+Passive,30.5794,5.0966,3.9499,18.7534
+Reactive,28.8314,4.8052,3.9113,23.3977
+Reactive + Placement (TOPSIS-ENTROPY),37.5336,6.2556,5.0322,0.2768
+Reactive + Placement (AMS),34.5095,5.7516,4.6376,8.3117
+Reactive + Placement (DBN-TABU-SEARCH),30.9994,5.1666,4.1919,17.6376
+Reactive + Placement (ISSA),37.6286,6.2714,5.0437,0.0245
+Reactive + Placement (OLAIA),37.6378,6.273,5.0455,0.0

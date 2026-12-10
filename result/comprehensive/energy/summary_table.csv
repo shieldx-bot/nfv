@@ -1,0 +1,8 @@
+,Total Energy (kWh),Mean per Host (kWh),Std per Host,Reduction vs Worst (%)
+Passive,163.2396,5.4413,6.1537,0.4735
+Reactive,136.9675,4.5656,6.4078,16.4915
+Reactive + Placement (TOPSIS-ENTROPY),164.0163,5.4672,8.2312,0.0
+Reactive + Placement (AMS),142.27,4.7423,7.4578,13.2586
+Reactive + Placement (DBN-TABU-SEARCH),110.5944,3.6865,6.5164,32.5711
+Reactive + Placement (ISSA),163.8843,5.4628,8.2425,0.0805
+Reactive + Placement (OLAIA),156.3796,5.2127,8.2791,4.6561

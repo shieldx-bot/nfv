@@ -1,0 +1,70 @@
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ /home/shieldx/Documents/project/CloudSimSDN/.venv/bin/python /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/vm_utilization/vm_utilization.py
+
+============================================================
+VM UTILIZATION
+============================================================
+=== Trung bình VM Utilization toàn hệ thống ===
+Passive: 0.1235 %
+Reactive: 0.1292 %
+Reactive + Placement (TOPSIS-ENTROPY): 0.1147 %
+Reactive + Placement (AMS): 0.1103 %
+Reactive + Placement (DBN-TABU-SEARCH): 0.1010 %
+Reactive + Placement (ISSA): 0.1149 %
+Reactive + Placement (OLAIA): 0.1139 %
+
+Kruskal-Wallis: H=1.591, p=0.9532 -> không có ý nghĩa (alpha=0.05)
+Post-hoc Mann-Whitney U (Bonferroni alpha=0.0024):
+  Passive vs Reactive: U=1197.0, p=0.8651 -> không có ý nghĩa
+  Passive vs Reactive + Placement (TOPSIS-ENTROPY): U=1322.0, p=0.3814 -> không có ý nghĩa
+  Passive vs Reactive + Placement (AMS): U=1316.0, p=0.5215 -> không có ý nghĩa
+  Passive vs Reactive + Placement (DBN-TABU-SEARCH): U=1299.0, p=0.4767 -> không có ý nghĩa
+  Passive vs Reactive + Placement (ISSA): U=1318.0, p=0.3971 -> không có ý nghĩa
+  Passive vs Reactive + Placement (OLAIA): U=1339.0, p=0.4224 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (TOPSIS-ENTROPY): U=1180.5, p=0.4465 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (AMS): U=1170.5, p=0.6174 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (DBN-TABU-SEARCH): U=1135.5, p=0.678 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (ISSA): U=1176.5, p=0.4651 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (OLAIA): U=1197.5, p=0.4815 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (AMS): U=1089.5, p=0.7772 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (DBN-TABU-SEARCH): U=1071.5, p=0.8058 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (ISSA): U=1097.0, p=0.9578 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (OLAIA): U=1119.0, p=0.9495 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (DBN-TABU-SEARCH): U=1135.5, p=0.9584 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (ISSA): U=1154.5, p=0.8465 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (OLAIA): U=1185.5, p=0.8088 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (ISSA): U=1136.5, p=0.8116 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (OLAIA): U=1152.5, p=0.8581 -> không có ý nghĩa
+  Reactive + Placement (ISSA) vs Reactive + Placement (OLAIA): U=1128.0, p=1 -> không có ý nghĩa
+[heatmap] Bỏ 16 VM không có mặt ở đủ mọi chiến thuật (ví dụ VM '*-dupNN' do di trú) -> chỉ giữ 42 VM gốc chung.
+
+============================================================
+MỨC ĐỘ CÂN BẰNG TẢI GIỮA CÁC VM
+============================================================
+Passive: std(utilization) = 0.1677  (càng thấp = tải càng cân bằng)
+Reactive: std(utilization) = 0.1963  (càng thấp = tải càng cân bằng)
+Reactive + Placement (TOPSIS-ENTROPY): std(utilization) = 0.1739  (càng thấp = tải càng cân bằng)
+Reactive + Placement (AMS): std(utilization) = 0.1611  (càng thấp = tải càng cân bằng)
+Reactive + Placement (DBN-TABU-SEARCH): std(utilization) = 0.1629  (càng thấp = tải càng cân bằng)
+Reactive + Placement (ISSA): std(utilization) = 0.1749  (càng thấp = tải càng cân bằng)
+Reactive + Placement (OLAIA): std(utilization) = 0.1690  (càng thấp = tải càng cân bằng)
+=> Chiến thuật cân bằng tải VM tốt nhất: Reactive + Placement (AMS)
+
+============================================================
+BẢNG TÓM TẮT
+============================================================
+                                        Mean VM Utilization (%)  Std VM Utilization (Load Balance)  Max VM Utilization (%)  Min VM Utilization (%)
+Passive                                                  0.1235                             0.1677                  0.4695                     0.0
+Reactive                                                 0.1292                             0.1963                  0.6079                     0.0
+Reactive + Placement (TOPSIS-ENTROPY)                    0.1147                             0.1739                  0.5742                     0.0
+Reactive + Placement (AMS)                               0.1103                             0.1611                  0.4792                     0.0
+Reactive + Placement (DBN-TABU-SEARCH)                   0.1010                             0.1629                  0.6116                     0.0
+Reactive + Placement (ISSA)                              0.1149                             0.1749                  0.5834                     0.0
+Reactive + Placement (OLAIA)                             0.1139                             0.1690                  0.5681                     0.0
+
+Đã lưu toàn bộ hình vào: /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/vm_utilization/
+  - fig1: VM utilization theo thời gian (timeseries)
+  - fig2: VM utilization trung bình mỗi VM (bar, mean±std)
+  - fig3: Phân phối VM utilization (boxplot)
+  - fig4: Heatmap VM utilization (n VM x chiến thuật)
+  - summary_table_vm_util.csv
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ 

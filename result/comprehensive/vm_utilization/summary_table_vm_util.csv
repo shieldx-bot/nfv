@@ -1,0 +1,8 @@
+,Mean VM Utilization (%),Std VM Utilization (Load Balance),Max VM Utilization (%),Min VM Utilization (%)
+Passive,0.1235,0.1677,0.4695,0.0
+Reactive,0.1292,0.1963,0.6079,0.0
+Reactive + Placement (TOPSIS-ENTROPY),0.1147,0.1739,0.5742,0.0
+Reactive + Placement (AMS),0.1103,0.1611,0.4792,0.0
+Reactive + Placement (DBN-TABU-SEARCH),0.101,0.1629,0.6116,0.0
+Reactive + Placement (ISSA),0.1149,0.1749,0.5834,0.0
+Reactive + Placement (OLAIA),0.1139,0.169,0.5681,0.0

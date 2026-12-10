@@ -1,0 +1,19 @@
+{
+  "signature_key": "serving_default",
+  "input_key": "lstm_1",
+  "output_key": "dense_output",
+  "input_tensor_name": "keras_tensor_33",
+  "output_tensor_name": "keras_tensor_43",
+  "look_back": 20,
+  "ahead": 5,
+  "actual_epochs": 81,
+  "final_learning_rate": 0.0001250000059371814,
+  "loss": "Huber(delta=0.1)",
+  "metrics": {
+    "MAE": 0.06064080446958542,
+    "RMSE": 0.08218219131231308,
+    "R2": 0.8151343464851379,
+    "MAPE": 12.420689582824707,
+    "sMAPE": 40.468406677246094
+  }
+}

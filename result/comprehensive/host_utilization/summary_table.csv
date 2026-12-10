@@ -1,0 +1,8 @@
+,Mean Utilization (%),Std Utilization (Load Balance)
+Passive,0.000708,0.001143
+Reactive,0.000679,0.001240
+Reactive + Placement (TOPSIS-ENTROPY),0.000645,0.001229
+Reactive + Placement (AMS),0.000633,0.001222
+Reactive + Placement (DBN-TABU-SEARCH),0.000581,0.001233
+Reactive + Placement (ISSA),0.000646,0.001234
+Reactive + Placement (OLAIA),0.000640,0.001233

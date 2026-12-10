@@ -1,0 +1,8 @@
+THỐNG KÊ CHO Uplink Utilization
+============================================================
+Kruskal-Wallis: H = 0.344, p = 0.8421, ý nghĩa = KHÔNG (alpha=0.05)
+
+Bonferroni alpha = 0.0167
+Passive vs Reactive: U = 617.0, p = 0.9621 -> có ý nghĩa
+Passive vs Reactive + Placement: U = 645.0, p = 0.7037 -> có ý nghĩa
+Reactive vs Reactive + Placement: U = 665.0, p = 0.5365 -> có ý nghĩa

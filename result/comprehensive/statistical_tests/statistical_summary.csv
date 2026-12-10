@@ -1,0 +1,3 @@
+Metric,Kruskal-Wallis H,p-value,epsilon_squared,Significant (p < 0.05)
+Downlink Utilization,0.32748538011696127,0.84896043973956,0.0,False
+Uplink Utilization,0.34372449683613465,0.8420951651204123,0.0,False

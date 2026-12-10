@@ -1,0 +1,51 @@
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ /home/shieldx/Documents/project/CloudSimSDN/.venv/bin/python /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/energy/energy.py
+=== Tổng năng lượng tiêu thụ toàn hệ thống ===
+Passive: 163.2396
+Reactive: 136.9675
+Reactive + Placement (TOPSIS-ENTROPY): 164.0163
+Reactive + Placement (AMS): 142.2700
+Reactive + Placement (DBN-TABU-SEARCH): 110.5944
+Reactive + Placement (ISSA): 163.8843
+Reactive + Placement (OLAIA): 156.3796
+
+=> Chiến thuật tiết kiệm năng lượng nhất: Reactive + Placement (DBN-TABU-SEARCH)
+
+Kruskal-Wallis test: H = 1.364, p-value = 0.968
+=> Chưa đủ bằng chứng khác biệt có ý nghĩa thống kê (p >= 0.05)
+
+Post-hoc Mann-Whitney U (Bonferroni alpha = 0.0024):
+  Passive vs Reactive: U=483.0, p=0.6308 -> không có ý nghĩa
+  Passive vs Reactive + Placement (TOPSIS-ENTROPY): U=472.0, p=0.7505 -> không có ý nghĩa
+  Passive vs Reactive + Placement (AMS): U=472.0, p=0.7506 -> không có ý nghĩa
+  Passive vs Reactive + Placement (DBN-TABU-SEARCH): U=535.0, p=0.2113 -> không có ý nghĩa
+  Passive vs Reactive + Placement (ISSA): U=469.0, p=0.7844 -> không có ý nghĩa
+  Passive vs Reactive + Placement (OLAIA): U=480.0, p=0.6626 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (TOPSIS-ENTROPY): U=446.0, p=0.9587 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (AMS): U=436.0, p=0.8418 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (DBN-TABU-SEARCH): U=487.0, p=0.5892 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (ISSA): U=444.0, p=0.9351 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (OLAIA): U=453.0, p=0.9705 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (AMS): U=441.0, p=0.8999 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (DBN-TABU-SEARCH): U=491.0, p=0.5489 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (ISSA): U=436.0, p=0.8416 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (OLAIA): U=449.0, p=0.9941 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (DBN-TABU-SEARCH): U=517.0, p=0.3253 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (ISSA): U=456.0, p=0.9352 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (OLAIA): U=466.0, p=0.8187 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (ISSA): U=407.0, p=0.5293 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (OLAIA): U=415.0, p=0.6096 -> không có ý nghĩa
+  Reactive + Placement (ISSA) vs Reactive + Placement (OLAIA): U=462.0, p=0.8648 -> không có ý nghĩa
+
+=== Bảng tóm tắt ===
+                                        Total Energy (kWh)  Mean per Host (kWh)  Std per Host  Reduction vs Worst (%)
+Passive                                           163.2396               5.4413        6.1537                  0.4735
+Reactive                                          136.9675               4.5656        6.4078                 16.4915
+Reactive + Placement (TOPSIS-ENTROPY)             164.0163               5.4672        8.2312                  0.0000
+Reactive + Placement (AMS)                        142.2700               4.7423        7.4578                 13.2586
+Reactive + Placement (DBN-TABU-SEARCH)            110.5944               3.6865        6.5164                 32.5711
+Reactive + Placement (ISSA)                       163.8843               5.4628        8.2425                  0.0805
+Reactive + Placement (OLAIA)                      156.3796               5.2127        8.2791                  4.6561
+
+Đã lưu bảng: /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/energy/summary_table.csv
+Đã lưu 4 hình vào /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/energy/: fig1_energy_timeseries.*, fig2_energy_mean_bar.*, fig3_energy_boxplot.*, fig4_energy_heatmap.*
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ `

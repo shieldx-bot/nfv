@@ -1,0 +1,4 @@
+Metric,Strategy A,Strategy B,U,p-value,Bonferroni alpha,Significant,Rank-biserial r,Effect size
+Uplink Utilization,Passive,Reactive,617.0,0.9620815644262697,0.016666666666666666,False,0.007346938775510292,negligible
+Uplink Utilization,Passive,Reactive + Placement,645.0,0.7036983060481914,0.016666666666666666,False,0.05306122448979589,negligible
+Uplink Utilization,Reactive,Reactive + Placement,665.0,0.5365483220230853,0.016666666666666666,False,0.08571428571428563,negligible

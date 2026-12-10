@@ -1,0 +1,8 @@
+,Mean Downlink Utilization,Std Downlink (Load Balance),Mean Uplink Utilization,Std Uplink (Load Balance)
+Passive,0.002421,0.002348,0.003105,0.006605
+Reactive,0.003596,0.003523,0.004606,0.009959
+Reactive + Placement (TOPSIS-ENTROPY),0.003142,0.003075,0.004099,0.009031
+Reactive + Placement (AMS),0.003283,0.003215,0.004242,0.009292
+Reactive + Placement (DBN-TABU-SEARCH),0.003463,0.003401,0.004437,0.009631
+Reactive + Placement (ISSA),0.003149,0.003082,0.004109,0.009056
+Reactive + Placement (OLAIA),0.003139,0.003073,0.004098,0.009039

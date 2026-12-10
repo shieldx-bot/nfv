@@ -1,0 +1,21 @@
+{
+  "feature_range_min": 0.0,
+  "feature_range_max": 1.0,
+  "data_min_": [
+    0.0
+  ],
+  "data_max_": [
+    1.0471877806149184
+  ],
+  "data_range_": [
+    1.0471877806149184
+  ],
+  "scale_": [
+    0.954938568336608
+  ],
+  "min_": [
+    0.0
+  ],
+  "input_length": 20,
+  "output_length": 5
+}

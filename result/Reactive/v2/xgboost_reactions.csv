@@ -1,0 +1,7 @@
+vm_name,vm_id,time,probability,action,success,note
+client-01,0,24.44,0.355556,CONFIG_FAULT_SCALE_OUT,true,faultSeverity=0.36, cpuTrend=0.00, bwTrend=0.00
+nat-01,26,40.00,0.999985,SCALE_OUT,true,horizontal scale out x1
+web-server-01,3,40.00,0.999985,SCALE_OUT,true,horizontal scale out x1
+client-01,0,50.00,0.000000,HOST_FAULT_SCALE_OUT,true,degradation=1.00, cpu=0.90, bw=1.00
+proxy-01,35,50.00,0.000000,HOST_FAULT_SCALE_OUT,true,degradation=1.00, cpu=0.49, bw=1.00
+fw-edge-01,15,50.00,0.000000,HOST_FAULT_SCALE_OUT,true,degradation=1.00, cpu=0.87, bw=1.00

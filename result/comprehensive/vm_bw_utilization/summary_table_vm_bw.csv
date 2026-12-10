@@ -1,0 +1,8 @@
+,Mean VM Bandwidth Utilization (bytes/s),Std BW Utilization (Load Balance),Max BW Utilization (bytes/s),Min BW Utilization (bytes/s)
+Passive,118872.2822,265272.9529,792269.5257,0.0
+Reactive,191902.1269,411265.0268,1143821.4518,0.0
+Reactive + Placement (TOPSIS-ENTROPY),167977.037,364635.6388,999167.6987,0.0
+Reactive + Placement (AMS),168982.9368,372019.108,1042309.7789,0.0
+Reactive + Placement (DBN-TABU-SEARCH),180221.8333,392812.905,1118043.7561,0.0
+Reactive + Placement (ISSA),168333.3417,365461.3349,1002779.1987,0.0
+Reactive + Placement (OLAIA),164335.3365,361286.8665,1001463.4824,0.0

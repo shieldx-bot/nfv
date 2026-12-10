@@ -1,0 +1,72 @@
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ /home/shieldx/Documents/project/CloudSimSDN/.venv/bin/python /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/vm_bw_utilization/vm_bw_utilization.py
+
+============================================================
+VM BANDWIDTH UTILIZATION
+============================================================
+=== Trung bình VM Bandwidth Utilization toàn hệ thống ===
+Passive: 118872.2822 bytes/s
+Reactive: 191902.1269 bytes/s
+Reactive + Placement (TOPSIS-ENTROPY): 167977.0370 bytes/s
+Reactive + Placement (AMS): 168982.9368 bytes/s
+Reactive + Placement (DBN-TABU-SEARCH): 180221.8333 bytes/s
+Reactive + Placement (ISSA): 168333.3417 bytes/s
+Reactive + Placement (OLAIA): 164335.3365 bytes/s
+
+Kruskal-Wallis: H=1.617, p=0.9513 -> không có ý nghĩa (alpha=0.05)
+Post-hoc Mann-Whitney U (Bonferroni alpha=0.0024):
+  Passive vs Reactive: U=1115.0, p=0.6691 -> không có ý nghĩa
+  Passive vs Reactive + Placement (TOPSIS-ENTROPY): U=1205.5, p=0.962 -> không có ý nghĩa
+  Passive vs Reactive + Placement (AMS): U=1240.0, p=0.9108 -> không có ý nghĩa
+  Passive vs Reactive + Placement (DBN-TABU-SEARCH): U=1171.5, p=0.846 -> không có ý nghĩa
+  Passive vs Reactive + Placement (ISSA): U=1207.5, p=0.9503 -> không có ý nghĩa
+  Passive vs Reactive + Placement (OLAIA): U=1248.0, p=0.8652 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (TOPSIS-ENTROPY): U=1196.0, p=0.368 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (AMS): U=1209.0, p=0.4181 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (DBN-TABU-SEARCH): U=1154.0, p=0.5687 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (ISSA): U=1197.0, p=0.3639 -> không có ý nghĩa
+  Reactive vs Reactive + Placement (OLAIA): U=1239.0, p=0.2973 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (AMS): U=1082.0, p=0.7282 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (DBN-TABU-SEARCH): U=1029.5, p=0.5638 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (ISSA): U=1095.5, p=0.9475 -> không có ý nghĩa
+  Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (OLAIA): U=1150.0, p=0.8696 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (DBN-TABU-SEARCH): U=1052.0, p=0.5642 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (ISSA): U=1172.0, p=0.7397 -> không có ý nghĩa
+  Reactive + Placement (AMS) vs Reactive + Placement (OLAIA): U=1215.0, p=0.638 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (ISSA): U=1179.5, p=0.5638 -> không có ý nghĩa
+  Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (OLAIA): U=1219.0, p=0.4895 -> không có ý nghĩa
+  Reactive + Placement (ISSA) vs Reactive + Placement (OLAIA): U=1160.0, p=0.8099 -> không có ý nghĩa
+[heatmap] Bỏ 16 VM không có mặt ở đủ cả 7 chiến thuật (ví dụ VM di trú/nhân bản) -> chỉ giữ 42 VM gốc chung.
+
+============================================================
+MỨC ĐỘ CÂN BẰNG TẢI MẠNG GIỮA CÁC VM
+============================================================
+Passive: std(bw utilization) = 265272.9529  (càng thấp = tải mạng càng cân bằng)
+Reactive: std(bw utilization) = 411265.0268  (càng thấp = tải mạng càng cân bằng)
+Reactive + Placement (TOPSIS-ENTROPY): std(bw utilization) = 364635.6388  (càng thấp = tải mạng càng cân bằng)
+Reactive + Placement (AMS): std(bw utilization) = 372019.1080  (càng thấp = tải mạng càng cân bằng)
+Reactive + Placement (DBN-TABU-SEARCH): std(bw utilization) = 392812.9050  (càng thấp = tải mạng càng cân bằng)
+Reactive + Placement (ISSA): std(bw utilization) = 365461.3349  (càng thấp = tải mạng càng cân bằng)
+Reactive + Placement (OLAIA): std(bw utilization) = 361286.8665  (càng thấp = tải mạng càng cân bằng)
+=> Chiến thuật cân bằng tải mạng tốt nhất: Passive
+
+============================================================
+BẢNG TÓM TẮT
+============================================================
+                                        Mean VM Bandwidth Utilization (bytes/s)  ...  Min BW Utilization (bytes/s)
+Passive                                                             118872.2822  ...                           0.0
+Reactive                                                            191902.1269  ...                           0.0
+Reactive + Placement (TOPSIS-ENTROPY)                               167977.0370  ...                           0.0
+Reactive + Placement (AMS)                                          168982.9368  ...                           0.0
+Reactive + Placement (DBN-TABU-SEARCH)                              180221.8333  ...                           0.0
+Reactive + Placement (ISSA)                                         168333.3417  ...                           0.0
+Reactive + Placement (OLAIA)                                        164335.3365  ...                           0.0
+
+[7 rows x 4 columns]
+
+Đã lưu toàn bộ hình vào: /home/shieldx/Documents/project/CloudSimSDN/result/comprehensive/vm_bw_utilization/
+  - fig1: VM bandwidth utilization theo thời gian (timeseries)
+  - fig2: VM bandwidth utilization trung bình mỗi VM (bar, mean±std)
+  - fig3: Phân phối VM bandwidth utilization (boxplot)
+  - fig4: Heatmap VM bandwidth utilization (VM gốc chung x chiến thuật)
+  - summary_table_vm_bw.csv
+((.venv) ) shieldx@shieldx-linux:~/Documents/project/CloudSimSDN$ 

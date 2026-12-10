@@ -1,0 +1,293 @@
+{
+  "nodes": [
+    {
+      "name": "client-01",
+      "type": "vm",
+      "group": "external-users",
+      "size": 1000,
+      "pes": 1,
+      "mips": 5000000,
+      "bw": 1000000,
+      "ram": 512
+    },
+    {
+      "name": "client-02",
+      "type": "vm",
+      "group": "external-users",
+      "size": 1000,
+      "pes": 1,
+      "mips": 5000000,
+      "bw": 1000000,
+      "ram": 512
+    },
+    {
+      "name": "client-03",
+      "type": "vm",
+      "group": "external-users",
+      "size": 1000,
+      "pes": 1,
+      "mips": 5000000,
+      "bw": 1000000,
+      "ram": 512
+    },
+    {
+      "name": "web-server-01",
+      "type": "vm",
+      "group": "app-tier",
+      "size": 1000,
+      "pes": 1,
+      "mips": 10000000,
+      "bw": 4000000,
+      "ram": 2048
+    },
+    {
+      "name": "web-server-02",
+      "type": "vm",
+      "group": "app-tier",
+      "size": 1000,
+      "pes": 1,
+      "mips": 10000000,
+      "bw": 4000000,
+      "ram": 2048
+    },
+    {
+      "name": "web-server-03",
+      "type": "vm",
+      "group": "app-tier",
+      "size": 1000,
+      "pes": 1,
+      "mips": 10000000,
+      "bw": 4000000,
+      "ram": 2048
+    },
+    {
+      "name": "web-server-04",
+      "type": "vm",
+      "group": "app-tier",
+      "size": 1000,
+      "pes": 1,
+      "mips": 10000000,
+      "bw": 4000000,
+      "ram": 2048
+    },
+    {
+      "name": "db-server-01",
+      "type": "vm",
+      "group": "db-tier",
+      "size": 1000,
+      "pes": 3,
+      "mips": 20000000,
+      "bw": 5000000,
+      "ram": 4096
+    },
+    {
+      "name": "db-server-02",
+      "type": "vm",
+      "group": "db-tier",
+      "size": 1000,
+      "pes": 3,
+      "mips": 20000000,
+      "bw": 5000000,
+      "ram": 4096
+    },
+    {
+      "name": "db-server-03",
+      "type": "vm",
+      "group": "db-tier",
+      "size": 1000,
+      "pes": 3,
+      "mips": 20000000,
+      "bw": 5000000,
+      "ram": 4096
+    },
+    {
+      "name": "db-server-04",
+      "type": "vm",
+      "group": "db-tier",
+      "size": 1000,
+      "pes": 3,
+      "mips": 20000000,
+      "bw": 5000000,
+      "ram": 4096
+    },
+
+    {
+      "name": "fw-edge-01",
+      "type": "middlebox",
+      "vnf_type": "FIREWALL",
+      "group": "security",
+      "size": 1000,
+      "pes": 1,
+      "mips": 4000000,
+      "mipoper": 150000,
+      "bw": 1200000,
+      "ram": 512
+    },
+    {
+      "name": "fw-core-01",
+      "type": "middlebox",
+      "vnf_type": "FIREWALL",
+      "group": "security",
+      "size": 1000,
+      "pes": 2,
+      "mips": 2400000,
+      "mipoper": 300000,
+      "bw": 4000000,
+      "ram": 1024
+    },
+    {
+      "name": "ids-01",
+      "type": "middlebox",
+      "vnf_type": "IDS",
+      "group": "security",
+      "size": 1000,
+      "pes": 2,
+      "mips": 16000000,
+      "mipoper": 800000,
+      "bw": 2400000,
+      "ram": 2048
+    },
+    {
+      "name": "dpi-01",
+      "type": "middlebox",
+      "vnf_type": "DPI",
+      "group": "security",
+      "size": 1000,
+      "pes": 2,
+      "mips": 20000000,
+      "mipoper": 700000,
+      "bw": 2400000,
+      "ram": 2048
+    },
+    {
+      "name": "lb-01",
+      "type": "middlebox",
+      "vnf_type": "LOAD_BALANCER",
+      "group": "load-balancing",
+      "size": 1000,
+      "pes": 2,
+      "mips": 8000000,
+      "mipoper": 250000,
+      "bw": 2400000,
+      "ram": 1024
+    },
+    {
+      "name": "nat-01",
+      "type": "middlebox",
+      "vnf_type": "NAT",
+      "group": "routing",
+      "size": 1000,
+      "pes": 1,
+      "mips": 1000000,
+      "mipoper": 5000,
+      "bw": 1200000,
+      "ram": 256
+    },
+    {
+      "name": "vpn-01",
+      "type": "middlebox",
+      "vnf_type": "VPN_GATEWAY",
+      "group": "routing",
+      "size": 1000,
+      "pes": 2,
+      "mips": 16000000,
+      "mipoper": 400000,
+      "bw": 2000000,
+      "ram": 1024
+    },
+    {
+      "name": "wan-opt-01",
+      "type": "middlebox",
+      "vnf_type": "WAN_OPTIMIZER",
+      "group": "optimization",
+      "size": 1000,
+      "pes": 2,
+      "mips": 10000000,
+      "mipoper": 300000,
+      "bw": 4000000,
+      "ram": 2048
+    },
+    {
+      "name": "video-opt-01",
+      "type": "middlebox",
+      "vnf_type": "VIDEO_OPTIMIZER",
+      "group": "optimization",
+      "size": 1000,
+      "pes": 2,
+      "mips": 20000000,
+      "mipoper": 600000,
+      "bw": 4000000,
+      "ram": 1024
+    },
+    {
+      "name": "proxy-01",
+      "type": "middlebox",
+      "vnf_type": "REVERSE_PROXY",
+      "group": "load-balancing",
+      "size": 1000,
+      "pes": 1,
+      "mips": 5000000,
+      "mipoper": 150000,
+      "bw": 2000000,
+      "ram": 512
+    }
+  ],
+  "links": [
+    { "name": "http",      "source": "client-01",    "destination": "web-server-01", "bandwidth": 3200000 },
+    { "name": "video",     "source": "client-02",    "destination": "web-server-03", "bandwidth": 2800000 },
+    { "name": "ipsec",     "source": "client-03",    "destination": "web-server-04", "bandwidth": 3400000 },
+    { "name": "sql",       "source": "db-server-01", "destination": "db-server-02",  "bandwidth": 3000000 },
+    { "name": "backup",    "source": "web-server-01","destination": "db-server-03",  "bandwidth": 2100000 },
+    { "name": "data-lake", "source": "web-server-02","destination": "db-server-04",  "bandwidth": 3600000 }
+  ],
+  "policies": [
+    {
+      "name": "policy_web_browsing",
+      "source": "client-01",
+      "destination": "web-server-01",
+      "flowname": "http",
+      "bandwidth": 5400000,
+      "sfc": [ "fw-edge-01" ]
+    },
+    {
+      "name": "policy_video_streaming",
+      "source": "client-02",
+      "destination": "web-server-03",
+      "flowname": "video",
+      "bandwidth": 4700000,
+      "sfc": [ "fw-edge-01"]
+    },
+    {
+      "name": "policy_db_replication",
+      "source": "db-server-01",
+      "destination": "db-server-02",
+      "flowname": "sql",
+      "bandwidth": 5300000,
+      "sfc": [ "fw-core-01"]
+    },
+    {
+      "name": "policy_remote_vpn_access",
+      "source": "client-03",
+      "destination": "web-server-04",
+      "flowname": "ipsec",
+      "bandwidth": 5880000,
+      "sfc": [ "fw-edge-01"]
+    },
+    {
+      "name": "policy_backup_job",
+      "source": "web-server-01",
+      "destination": "db-server-03",
+      "flowname": "backup",
+      "bandwidth": 3500000,
+      "sfc": [ "fw-core-01"]
+    },
+    {
+      "name": "policy_analytics_pipeline",
+      "source": "web-server-02",
+      "destination": "db-server-04",
+      "flowname": "data-lake",
+      "bandwidth": 6400000,
+      "sfc": [ "fw-core-01" ]
+    }
+  ]
+}

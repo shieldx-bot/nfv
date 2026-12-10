@@ -1,0 +1,8 @@
+THỐNG KÊ CHO Downlink Utilization
+============================================================
+Kruskal-Wallis: H = 0.327, p = 0.849, ý nghĩa = KHÔNG (alpha=0.05)
+
+Bonferroni alpha = 0.0167
+Passive vs Reactive: U = 15.0, p = 0.6991 -> có ý nghĩa
+Passive vs Reactive + Placement: U = 17.0, p = 0.9372 -> có ý nghĩa
+Reactive vs Reactive + Placement: U = 21.0, p = 0.6991 -> có ý nghĩa

@@ -1,0 +1,18 @@
+{
+  "signature_key": "serving_default",
+  "input_key": "lstm_1",
+  "output_key": "dense_output",
+  "input_tensor_name": "keras_tensor",
+  "output_tensor_name": "keras_tensor_10",
+  "look_back": 20,
+  "ahead": 5,
+  "actual_epochs": 47,
+  "final_learning_rate": 6.25000029685907e-05,
+  "loss": "Huber(delta=0.1)",
+  "metrics": {
+    "MAPE": 18.0584716796875,
+    "MAE": 0.10771221667528152,
+    "RMSE": 0.15005135536193848,
+    "sMAPE": 20.902151107788086
+  }
+}

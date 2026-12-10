@@ -1,0 +1,62 @@
+{
+  "scenario": "q1_balanced",
+  "topology": "/home/shieldx/Documents/project_backup/project/CloudSimSDN/lavp_topology/virtual-sfc-4vnf.json",
+  "horizon": 500.0,
+  "window": 1.0,
+  "seed": 42,
+  "overload_threshold": 1.0,
+  "n_requests": 27836,
+  "stats": [
+    {
+      "kind": "cpu",
+      "resource": "client-01",
+      "capacity": 5000000.0,
+      "mean": 0.1696,
+      "max": 0.3086,
+      "overload_frac": 0.0,
+      "episodes": []
+    },
+    {
+      "kind": "cpu",
+      "resource": "web-server-01",
+      "capacity": 10000000.0,
+      "mean": 0.1698,
+      "max": 0.3256,
+      "overload_frac": 0.0,
+      "episodes": []
+    },
+    {
+      "kind": "bw",
+      "resource": "http",
+      "capacity": 5000000.0,
+      "mean": 0.1696,
+      "max": 0.3073,
+      "overload_frac": 0.0,
+      "episodes": []
+    }
+  ],
+  "vnf_traversal": {
+    "dpi-01": {
+      "mean": 0.3533,
+      "max": 0.6403
+    },
+    "fw-01": {
+      "mean": 0.7066,
+      "max": 1.2806
+    },
+    "ids-01": {
+      "mean": 0.3533,
+      "max": 0.6403
+    },
+    "lb-01": {
+      "mean": 0.3533,
+      "max": 0.6403
+    }
+  },
+  "interarrival": {
+    "n": 27835,
+    "mean": 0.017961204938215562,
+    "p50": 0.012320073468004011,
+    "p99": 0.08300992263484089
+  }
+}

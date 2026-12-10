@@ -1,0 +1,5 @@
+vm_name,vm_id,time,probability,action,success,note
+nat-01,26,40.00,0.999985,SCALE_OUT,true,horizontal scale out x1
+web-server-01,3,40.00,0.999985,SCALE_OUT,true,horizontal scale out x1
+proxy-01,35,220.00,0.999985,SCALE_OUT,true,horizontal scale out x1
+nat-01,26,300.00,0.999985,SCALE_OUT,true,horizontal scale out x1

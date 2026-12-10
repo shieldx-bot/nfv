@@ -1,0 +1,749 @@
+{
+  "nodes": [
+    {
+      "name": "sw-01",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 3,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-02",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-03",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 5,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-04",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-05",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-06",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 6,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-07",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 6,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-08",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-09",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 6,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-10",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 5,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-11",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 6,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-12",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 5,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-13",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 5,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-14",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-15",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-16",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 6,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-17",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 6,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-18",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-19",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 3,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-20",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-21",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-22",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 5,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-23",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 4,
+      "bw": 80000000
+    },
+    {
+      "name": "sw-24",
+      "type": "core",
+      "iops": 40000000,
+      "upports": 0,
+      "downports": 3,
+      "bw": 80000000
+    },
+    {
+      "name": "host-01",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-02",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-03",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-04",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-05",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-06",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-07",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-08",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-09",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-10",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-11",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-12",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-13",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-14",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-15",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-16",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-17",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-18",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-19",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-20",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-21",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-22",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-23",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    },
+    {
+      "name": "host-24",
+      "type": "host",
+      "pes": 3,
+      "mips": 40000000,
+      "ram": 10240,
+      "storage": 10000000,
+      "bw": 80000000
+    }
+  ],
+  "links": [
+    {
+      "source": "sw-01",
+      "destination": "sw-02",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-01",
+      "destination": "sw-06",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-02",
+      "destination": "sw-03",
+      "latency": 11.0
+    },
+    {
+      "source": "sw-02",
+      "destination": "sw-06",
+      "latency": 9.5
+    },
+    {
+      "source": "sw-03",
+      "destination": "sw-04",
+      "latency": 25.0
+    },
+    {
+      "source": "sw-03",
+      "destination": "sw-05",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-03",
+      "destination": "sw-07",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-04",
+      "destination": "sw-05",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-04",
+      "destination": "sw-07",
+      "latency": 8.5
+    },
+    {
+      "source": "sw-05",
+      "destination": "sw-08",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-06",
+      "destination": "sw-07",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-06",
+      "destination": "sw-09",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-06",
+      "destination": "sw-11",
+      "latency": 19.0
+    },
+    {
+      "source": "sw-07",
+      "destination": "sw-08",
+      "latency": 11.5
+    },
+    {
+      "source": "sw-07",
+      "destination": "sw-09",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-08",
+      "destination": "sw-10",
+      "latency": 9.0
+    },
+    {
+      "source": "sw-09",
+      "destination": "sw-10",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-09",
+      "destination": "sw-11",
+      "latency": 14.0
+    },
+    {
+      "source": "sw-09",
+      "destination": "sw-12",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-10",
+      "destination": "sw-13",
+      "latency": 9.5
+    },
+    {
+      "source": "sw-10",
+      "destination": "sw-14",
+      "latency": 8.5
+    },
+    {
+      "source": "sw-11",
+      "destination": "sw-12",
+      "latency": 9.0
+    },
+    {
+      "source": "sw-11",
+      "destination": "sw-15",
+      "latency": 13.0
+    },
+    {
+      "source": "sw-11",
+      "destination": "sw-19",
+      "latency": 28.0
+    },
+    {
+      "source": "sw-12",
+      "destination": "sw-13",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-12",
+      "destination": "sw-16",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-13",
+      "destination": "sw-14",
+      "latency": 6.5
+    },
+    {
+      "source": "sw-13",
+      "destination": "sw-17",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-14",
+      "destination": "sw-18",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-15",
+      "destination": "sw-16",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-15",
+      "destination": "sw-20",
+      "latency": 13.0
+    },
+    {
+      "source": "sw-16",
+      "destination": "sw-17",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-16",
+      "destination": "sw-21",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-16",
+      "destination": "sw-22",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-17",
+      "destination": "sw-22",
+      "latency": 8.5
+    },
+    {
+      "source": "sw-17",
+      "destination": "sw-23",
+      "latency": 10.0
+    },
+    {
+      "source": "sw-17",
+      "destination": "sw-18",
+      "latency": 8.0
+    },
+    {
+      "source": "sw-18",
+      "destination": "sw-24",
+      "latency": 9.0
+    },
+    {
+      "source": "sw-19",
+      "destination": "sw-20",
+      "latency": 12.0
+    },
+    {
+      "source": "sw-20",
+      "destination": "sw-21",
+      "latency": 7.0
+    },
+    {
+      "source": "sw-21",
+      "destination": "sw-22",
+      "latency": 3.0
+    },
+    {
+      "source": "sw-22",
+      "destination": "sw-23",
+      "latency": 6.0
+    },
+    {
+      "source": "sw-23",
+      "destination": "sw-24",
+      "latency": 9.0
+    },
+    {
+      "source": "sw-01",
+      "destination": "host-01",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-02",
+      "destination": "host-02",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-03",
+      "destination": "host-03",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-04",
+      "destination": "host-04",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-05",
+      "destination": "host-05",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-06",
+      "destination": "host-06",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-07",
+      "destination": "host-07",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-08",
+      "destination": "host-08",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-09",
+      "destination": "host-09",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-10",
+      "destination": "host-10",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-11",
+      "destination": "host-11",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-12",
+      "destination": "host-12",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-13",
+      "destination": "host-13",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-14",
+      "destination": "host-14",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-15",
+      "destination": "host-15",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-16",
+      "destination": "host-16",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-17",
+      "destination": "host-17",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-18",
+      "destination": "host-18",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-19",
+      "destination": "host-19",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-20",
+      "destination": "host-20",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-21",
+      "destination": "host-21",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-22",
+      "destination": "host-22",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-23",
+      "destination": "host-23",
+      "latency": 0.01
+    },
+    {
+      "source": "sw-24",
+      "destination": "host-24",
+      "latency": 0.01
+    }
+  ]
+}

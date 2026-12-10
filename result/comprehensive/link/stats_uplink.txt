@@ -1,0 +1,26 @@
+THỐNG KÊ CHO Uplink Utilization
+============================================================
+Kruskal-Wallis: H = 0.990, p = 0.986, ý nghĩa = KHÔNG (alpha=0.05)
+
+Bonferroni alpha = 0.0024
+Passive vs Reactive: U = 617.0, p = 0.9621 -> có ý nghĩa
+Passive vs Reactive + Placement (TOPSIS-ENTROPY): U = 645.0, p = 0.7037 -> có ý nghĩa
+Passive vs Reactive + Placement (AMS): U = 636.0, p = 0.7846 -> có ý nghĩa
+Passive vs Reactive + Placement (DBN-TABU-SEARCH): U = 627.0, p = 0.8678 -> có ý nghĩa
+Passive vs Reactive + Placement (ISSA): U = 645.0, p = 0.7037 -> có ý nghĩa
+Passive vs Reactive + Placement (OLAIA): U = 645.0, p = 0.7037 -> có ý nghĩa
+Reactive vs Reactive + Placement (TOPSIS-ENTROPY): U = 665.0, p = 0.5365 -> có ý nghĩa
+Reactive vs Reactive + Placement (AMS): U = 656.0, p = 0.6093 -> có ý nghĩa
+Reactive vs Reactive + Placement (DBN-TABU-SEARCH): U = 638.0, p = 0.7664 -> có ý nghĩa
+Reactive vs Reactive + Placement (ISSA): U = 666.0, p = 0.5287 -> có ý nghĩa
+Reactive vs Reactive + Placement (OLAIA): U = 666.0, p = 0.5287 -> có ý nghĩa
+Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (AMS): U = 579.0, p = 0.6949 -> có ý nghĩa
+Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (DBN-TABU-SEARCH): U = 566.0, p = 0.5846 -> có ý nghĩa
+Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (ISSA): U = 605.0, p = 0.9337 -> có ý nghĩa
+Reactive + Placement (TOPSIS-ENTROPY) vs Reactive + Placement (OLAIA): U = 614.0, p = 0.9905 -> có ý nghĩa
+Reactive + Placement (AMS) vs Reactive + Placement (DBN-TABU-SEARCH): U = 576.0, p = 0.6687 -> có ý nghĩa
+Reactive + Placement (AMS) vs Reactive + Placement (ISSA): U = 644.0, p = 0.7125 -> có ý nghĩa
+Reactive + Placement (AMS) vs Reactive + Placement (OLAIA): U = 648.0, p = 0.6774 -> có ý nghĩa
+Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (ISSA): U = 658.0, p = 0.5928 -> có ý nghĩa
+Reactive + Placement (DBN-TABU-SEARCH) vs Reactive + Placement (OLAIA): U = 658.0, p = 0.5928 -> có ý nghĩa
+Reactive + Placement (ISSA) vs Reactive + Placement (OLAIA): U = 621.0, p = 0.9242 -> có ý nghĩa

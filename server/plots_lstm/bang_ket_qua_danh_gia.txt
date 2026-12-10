@@ -1,0 +1,8 @@
+Tên chỉ số đánh giá | Giá trị
+-----------------------------
+MAE                 | 0,06   
+RMSE                | 0,08   
+R²                  | 0,8273 
+MAPE                | 11,99% 
+
+Bảng: Kết quả từ mô hình dự đoán lưu lượng mạng LSTM
